@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "The tests passed on my machine, the rollback is just revert-and-apologize on Monday, and nobody touches this endpoint on weekends anyway.";
+  "Tests passed on my machine, rollback is 'revert and blame Monday', and nobody uses this endpoint on weekends — ship it.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line);
